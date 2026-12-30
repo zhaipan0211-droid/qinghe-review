@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050507">
+  <title>青禾 · 任务变更核对</title>
+  <link rel="icon" href="/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="preload" as="image" href="/assets/plates/leaf.png">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+<div id="app"></div>
+<dialog id="dialog" aria-labelledby="modalTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="taskFile" accept=".json,.csv" hidden>
+<input type="file" id="chatFile" accept=".csv" hidden>
+</body>
+</html>
