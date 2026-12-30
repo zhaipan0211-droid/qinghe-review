@@ -1,0 +1,4 @@
+interface:
+  display_name: "青禾 · 任务核对向导"
+  short_description: "在本机启动青禾，用两批示例练习核对聊天原话、确认变更和交接任务"
+  default_prompt: "用 $qinghe-review 带我从示例开始，核对第一批任务变更。"

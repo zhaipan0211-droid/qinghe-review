@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="24" viewBox="0 0 448 24" role="img" aria-label="Node.js 22.13+ · DeepSeek · 本机运行 · 人工确认">
+  <g fill="#1b1c20">
+    <rect width="124" height="24" rx="5"/>
+    <rect x="132" width="116" height="24" rx="5"/>
+    <rect x="256" width="92" height="24" rx="5"/>
+    <rect x="356" width="92" height="24" rx="5" fill="#c1fa56"/>
+  </g>
+  <g fill="#c1fa56">
+    <circle cx="14" cy="12" r="3.25"/>
+    <circle cx="146" cy="12" r="3.25"/>
+    <circle cx="270" cy="12" r="3.25"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#fff">
+    <text x="70" y="16.2">Node.js 22.13+</text>
+    <text x="198" y="16.2">DeepSeek</text>
+    <text x="310" y="16.2">本机运行</text>
+    <text x="410" y="16.2" fill="#141414">人工确认</text>
+  </g>
+  <path d="m366 12 3 3 6-6" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
